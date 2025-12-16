@@ -1,0 +1,28 @@
+@media screen and (max-width:648px) {
+ .container{
+grid-template-areas:"yes yes yes yes yes yes yes yes yes yes yes yes" 
+"no no no no no no no no no no no no"
+"k k k k k k s s s s s s"
+"y y y y y y y y y y y y"
+"g g g g g g o o o o o o"
+"n n n n n n o o o o o o"
+"q q q q q q q q q q q q"
+"p p p p p p p p p p p p"
+
+ }
+ .d{
+    padding: 90px;
+   }
+   .f{display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center ;
+
+   }
+   .f button{
+    width: 50%;
+    
+border-radius: 50px;
+
+   }
+}
